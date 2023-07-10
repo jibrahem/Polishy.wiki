@@ -10,9 +10,9 @@ Welcome to the Polishy wiki!
 > > * The validations will come up on the screen for what data is inputed that is not valid.
 ### Log in
 > * As a registered and unauthorized user, they may log in to the website via a log-in modal form.
-     > > * On the **/** page:
-        > > > * It will require to enter my email and password on a form.
-        > > > * It will log in upon successful completion of the log-up form.
+> > * On the **/** page:
+> > > * It will require to enter my email and password on a form.
+> > > * It will log in upon successful completion of the log-up form.
 > > * When invalid data entered on the log-up form:
 > > > * Validation errors come up on the screen for what was invalid
 
