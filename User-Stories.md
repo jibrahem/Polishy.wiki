@@ -15,4 +15,20 @@ Welcome to the Polishy wiki!
 > > > * It will log in upon successful completion of the log-up form.
 > > * When invalid data entered on the log-up form:
 > > > * Validation errors come up on the screen for what was invalid
+### Demo User
+> * As an unregistered and unauthorized user, there will be a demo user button on the login modal to allow someone to visit the site as a guest without signing up or logging in.
+### Log Out
+> * There will be a your account button in the left side of the nav bar where on click there is a dropdown with a sign out link
+> > * When the sign out link is clicked, the user will be signed out and return to the front page that has all the items that can be purchased
+## Reviews
+### Viewing Reviews
+### Creating Reviews
+### Updating Reviews
+### Deleting Reviews
+## Shopping Cart
+### Viewing Shopping Cart
+### Add Items to Shopping Cart
+### Updating Items in Shopping Cart
+### Deleting Shopping Cart
+
 
