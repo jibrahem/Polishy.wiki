@@ -14,20 +14,23 @@
 * Logged in user can delete their review
 * All users can view the reviews for a polish
 
-## 4. Polishes
-* Logged in user can create a polish
-* Logged in user can update their polish
-* Logged in user can delete their polish
-* All users can view the polishes for sale
-
-## 5. Shopping Cart
+## 4. Shopping Cart
 * A user can add items to their cart
 * A user can update their items in their cart
 * A user can delete the items from their cart
 * A user can view the items in their cart
 
+## 5. Polishes
+* Logged in user can create a polish
+* Logged in user can update their polish
+* Logged in user can delete their polish
+* All users can view the polishes for sale
+
 ## 6. Favorite
-Logged in user can favorite and unfavorite polishes
+* Logged in user can favorite and unfavorite polishes
 
 ## 7. Search Bar
-Anyone can search for a certain polish color
+* Anyone can search for a certain polish color
+
+##8. Following
+* A logged in user can follow and unfollow other users to see what polishes they are selling
