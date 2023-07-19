@@ -1,6 +1,5 @@
 
-![Untitled (1)](https://github.com/jibrahem/Polishy/assets/118121002/58f9b2ee-3ec7-4c88-8b18-9e7b4c529e9e)
-
+![Untitled (2)](https://github.com/jibrahem/Polishy/assets/118121002/ce0fe25e-d7d0-4c79-958f-aaa56ab99a43)
 
 
 # Backend Routes
