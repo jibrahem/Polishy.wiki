@@ -26,11 +26,12 @@
 * Logged in user can delete their polish
 * All users can view the polishes for sale
 
-## 6. Favorite
+## 6. AWS
+* Use AWS for an image upload for the polishes and reviews
+
+## 7. Favorite
 * Logged in user can favorite and unfavorite polishes
 
-## 7. Search Bar
+## 8. Search Bar
 * Anyone can search for a certain polish color
 
-##8. Following
-* A logged in user can follow and unfollow other users to see what polishes they are selling
